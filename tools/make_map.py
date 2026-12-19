@@ -38,6 +38,11 @@ PLACES = [
     ("Sanya", "China", 18.25, 109.51, "visited"),
     ("Shenyang", "China", 41.80, 123.43, "visited"),
     ("Xiamen", "China", 24.48, 118.09, "visited"),
+    ("San Sebastián", "Spain", 43.32, -1.98, "visited"),
+    ("Bilbao", "Spain", 43.26, -2.93, "visited"),
+    ("Madrid", "Spain", 40.42, -3.70, "visited"),
+    ("Valencia", "Spain", 39.47, -0.38, "visited"),
+    ("Zurich, Interlaken and Grindelwald", "Switzerland", 46.95, 8.20, "visited"),
 ]
 
 # map window (degrees) and look
