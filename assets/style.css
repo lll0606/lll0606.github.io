@@ -16,15 +16,13 @@ body { margin: 0; color: var(--ink); background: #fff; font-family: "Figtree", -
 a { color: var(--sea); text-decoration: none; }
 a:hover { text-decoration: underline; }
 img { max-width: 100%; display: block; }
+.nowrap { white-space: nowrap; }
 
 .page { max-width: 1160px; margin: 0 auto; padding: 0 32px; display: grid; grid-template-columns: 320px 1fr; gap: 60px; }
 
 /* sidebar */
 .side { position: sticky; top: 0; align-self: start; padding: 56px 0 40px; }
 .side .photo { width: 100%; height: auto; border-radius: 14px; }
-.motto { margin: 10px 2px 0; font-size: 12.5px; line-height: 1.5; color: var(--soft); }
-.motto span { font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif; font-size: 13.5px; letter-spacing: 0.06em; color: var(--ink); }
-.motto em { font-family: "Instrument Serif", Georgia, serif; font-size: 14px; }
 .side h1 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 40px; line-height: 1.05; margin: 22px 0 6px; }
 .side .role { color: var(--soft); margin: 0 0 18px; font-size: 15px; line-height: 1.5; }
 .side ul { list-style: none; padding: 0; margin: 0; font-size: 15px; }
@@ -39,6 +37,9 @@ main { padding: 56px 0 80px; min-width: 0; }
 .hello { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400; font-size: 54px; line-height: 1.1; margin: 0 0 16px; }
 .hello .wave { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: var(--sun); margin-left: 6px; vertical-align: middle; }
 main > p { max-width: 640px; }
+main > p.motto { margin-top: -4px; font-size: 13px; color: var(--soft); }
+.motto span { font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", serif; letter-spacing: 0.05em; margin-right: 6px; }
+.motto em { font-family: "Instrument Serif", Georgia, serif; font-size: 14.5px; }
 .hello .avatar { display: inline-block; width: 88px; height: 88px; border-radius: 50%; object-fit: cover; vertical-align: -18px; margin-right: 16px; border: 3px solid #fff; box-shadow: 0 0 0 1px var(--line); }
 
 
