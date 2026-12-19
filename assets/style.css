@@ -81,6 +81,7 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 .paper a { font-weight: 700; color: var(--ink); }
 .paper a:hover { color: var(--sea); text-decoration: none; }
 .paper small { display: block; color: var(--soft); font-size: 13.5px; }
+.paper small a { color: var(--sea); font-weight: 600; }
 
 details { margin-top: 18px; border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; }
 summary { cursor: pointer; font-weight: 700; }
