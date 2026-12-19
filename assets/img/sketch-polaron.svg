@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 36 296 114">
+<defs><filter id="r" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="1" seed="4"/><feDisplacementMap in="SourceGraphic" scale="1.3"/></filter>
+<marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#1d2733" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+<g filter="url(#r)" fill="none" stroke="#1d2733" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" font-family="Segoe Print, Bradley Hand, Comic Sans MS, sans-serif">
+<circle cx="30.0" cy="134.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="56.0" cy="134.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="82.0" cy="134.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="108.0" cy="134.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="134.0" cy="134.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="160.0" cy="134.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="186.0" cy="134.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="212.0" cy="134.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="238.0" cy="134.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="264.0" cy="134.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="290.0" cy="134.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="43.0" cy="120.0" r="4.2" fill="#1f6f9f" stroke="#1f6f9f" stroke-width="1.2"/>
+<circle cx="69.0" cy="120.0" r="4.2" fill="#1f6f9f" stroke="#1f6f9f" stroke-width="1.2"/>
+<circle cx="95.0" cy="120.0" r="4.2" fill="#1f6f9f" stroke="#1f6f9f" stroke-width="1.2"/>
+<circle cx="121.0" cy="120.0" r="4.2" fill="#1f6f9f" stroke="#1f6f9f" stroke-width="1.2"/>
+<circle cx="147.0" cy="120.0" r="4.2" fill="#1f6f9f" stroke="#1f6f9f" stroke-width="1.2"/>
+<circle cx="173.0" cy="120.0" r="4.2" fill="#1f6f9f" stroke="#1f6f9f" stroke-width="1.2"/>
+<circle cx="199.0" cy="120.0" r="4.2" fill="#1f6f9f" stroke="#1f6f9f" stroke-width="1.2"/>
+<circle cx="225.0" cy="120.0" r="4.2" fill="#1f6f9f" stroke="#1f6f9f" stroke-width="1.2"/>
+<circle cx="251.0" cy="120.0" r="4.2" fill="#1f6f9f" stroke="#1f6f9f" stroke-width="1.2"/>
+<circle cx="277.0" cy="120.0" r="4.2" fill="#1f6f9f" stroke="#1f6f9f" stroke-width="1.2"/>
+<circle cx="30.0" cy="108.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="56.0" cy="108.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="82.0" cy="108.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="108.0" cy="108.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="134.0" cy="108.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="160.0" cy="108.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="186.0" cy="108.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="212.0" cy="108.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="238.0" cy="108.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="264.0" cy="108.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="290.0" cy="108.0" r="14" fill="#fff" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="178.0" cy="84.0" r="8.5" fill="#e3e6ea" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="196.0" cy="84.0" r="8.5" fill="#e3e6ea" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="214.0" cy="84.0" r="8.5" fill="#e3e6ea" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="187.0" cy="68.0" r="8.5" fill="#e3e6ea" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="205.0" cy="68.0" r="8.5" fill="#e3e6ea" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="196.0" cy="52.0" r="8.5" fill="#e3e6ea" stroke="#1d2733" stroke-width="2.1"/>
+<circle cx="82" cy="108" r="18" fill="#f2c230" opacity="0.35" stroke="none"/>
+<circle cx="82.0" cy="108.0" r="11" fill="#f2c230" stroke="#1d2733" stroke-width="2.1"/>
+<text x="82" y="112" font-size="13" fill="#1d2733" stroke="none" text-anchor="middle">e⁻</text>
+<path d="M88 94 C 96 76, 112 76, 108 94" stroke-dasharray="3 4" marker-end="url(#ah)"/>
+<path d="M114 94 C 122 76, 138 78, 132 92" stroke="#8a96a3" stroke-dasharray="3 4" marker-end="url(#ah)"/>
+<text x="80" y="64" font-size="14" fill="#5b6775" stroke="none" text-anchor="middle">polaron hops</text>
+<path d="M238 116 L238 100" stroke="#1f6f9f" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M264 100 L264 116" stroke="#1f6f9f" stroke-width="2" marker-end="url(#ah)"/>
+<path d="M290 116 L290 100" stroke="#1f6f9f" stroke-width="2" marker-end="url(#ah)"/>
+<text x="270" y="76" font-size="14" fill="#5b6775" stroke="none" text-anchor="middle">spins</text>
+</g></svg>
