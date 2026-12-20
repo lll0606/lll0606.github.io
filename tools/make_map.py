@@ -47,6 +47,7 @@ PLACES = [
     ("Qinhuangdao", "China", 39.94, 119.60, "visited"),
     ("Jinan", "China", 36.65, 117.12, "visited"),
     ("Penglai", "China", 37.81, 120.76, "visited"),
+    ("Mallorca", "Spain", 39.62, 2.95, "visited"),
     ("San Sebastián", "Spain", 43.32, -1.98, "visited"),
     ("Bilbao", "Spain", 43.26, -2.93, "visited"),
     ("Madrid", "Spain", 40.42, -3.70, "visited"),
@@ -66,7 +67,7 @@ CITY = {  # English name: (Chinese, Spanish)
     "Seville": ("塞维利亚", "Sevilla"), "Granada": ("格拉纳达", "Granada"), "Sicily": ("西西里", "Sicilia"), "Naples": ("那不勒斯", "Nápoles"),
     "Aachen": ("亚琛", "Aquisgrán"), "Cologne": ("科隆", "Colonia"), "Rennes": ("雷恩", "Rennes"), "Nantes": ("南特", "Nantes"),
     "Andorra": ("安道尔", "Andorra"), "Xinjiang": ("新疆", "Xinjiang"), "Kunming": ("昆明", "Kunming"), "Sanya": ("三亚", "Sanya"),
-    "Shenyang": ("沈阳", "Shenyang"), "Xiamen": ("厦门", "Xiamen"), "Guizhou": ("贵州", "Guizhou"), "Qinhuangdao": ("秦皇岛", "Qinhuangdao"), "Jinan": ("济南", "Jinan"), "Penglai": ("蓬莱", "Penglai"), "San Sebastián": ("圣塞巴斯蒂安", "San Sebastián"),
+    "Shenyang": ("沈阳", "Shenyang"), "Xiamen": ("厦门", "Xiamen"), "Guizhou": ("贵州", "Guizhou"), "Qinhuangdao": ("秦皇岛", "Qinhuangdao"), "Jinan": ("济南", "Jinan"), "Penglai": ("蓬莱", "Penglai"), "Mallorca": ("马略卡岛", "Mallorca"), "San Sebastián": ("圣塞巴斯蒂安", "San Sebastián"),
     "Bilbao": ("毕尔巴鄂", "Bilbao"), "Madrid": ("马德里", "Madrid"), "Valencia": ("瓦伦西亚", "Valencia"),
     "Zurich, Interlaken and Grindelwald": ("苏黎世、因特拉肯和格林德瓦", "Zúrich, Interlaken y Grindelwald"),
 }
