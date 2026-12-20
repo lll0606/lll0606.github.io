@@ -60,7 +60,7 @@ ZH = {
     "preprints": "预印本",
     "beyond": "我指导博士生和访问学生，在欧洲研究人员之夜向公众介绍催化研究，也和年轻研究者分享玛丽·居里项目的申请经验。",
     "mk_lived": "生活过", "mk_visited": "去过", "mk_hint": "拖动地图可移动，双指缩放或点击 + 和 &minus; 放大缩小", "mk_note": "多走走，多感受。",
-    "footer": "ICIQ，Avinguda dels Països Catalans 16, 43007 Tarragona，西班牙 · 最后更新于 <span class=\"upd\"></span>",
+    "footer": "ICIQ，Avinguda dels Països Catalans 16, 43007 Tarragona，西班牙 · 最后更新于 <span class=\"upd\"></span> · © <span class=\"upd-y\"></span> Lulu Li",
 }
 
 ES = {
@@ -97,7 +97,7 @@ ES = {
     "preprints": "Preprints",
     "beyond": "Superviso a estudiantes de doctorado y visitantes, hablo de catálisis con el público en la Noche Europea de los Investigadores y comparto consejos sobre las becas MSCA con investigadores más jóvenes.",
     "mk_lived": "he vivido", "mk_visited": "he visitado", "mk_hint": "arrastra para moverte; pellizca o usa + y &minus; para hacer zoom", "mk_note": "Viaja más, siente más.",
-    "footer": "ICIQ, Avinguda dels Països Catalans 16, 43007 Tarragona, España · Actualizado en <span class=\"upd\"></span>",
+    "footer": "ICIQ, Avinguda dels Països Catalans 16, 43007 Tarragona, España · Actualizado en <span class=\"upd\"></span> · © <span class=\"upd-y\"></span> Lulu Li",
 }
 
 MONTHS = {
@@ -132,6 +132,7 @@ CODE = r"""
       var ES_M = ['', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
       var txt = l === 'zh' ? y + ' 年 ' + mi + ' 月' : l === 'es' ? ES_M[mi] + ' de ' + y : EN_M[mi] + ' ' + y;
       [].forEach.call(document.querySelectorAll('.upd'), function (n) { n.textContent = txt; });
+      [].forEach.call(document.querySelectorAll('.upd-y'), function (n) { n.textContent = y; });
     }
     document.documentElement.lang = l === 'zh' ? 'zh-CN' : l;
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lang') === l ? 'true' : 'false'); });

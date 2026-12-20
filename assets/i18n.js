@@ -63,7 +63,7 @@ var I18N = {
   "mk_visited": "去过",
   "mk_hint": "拖动地图可移动，双指缩放或点击 + 和 &minus; 放大缩小",
   "mk_note": "多走走，多感受。",
-  "footer": "ICIQ，Avinguda dels Països Catalans 16, 43007 Tarragona，西班牙 · 最后更新于 <span class=\"upd\"></span>"
+  "footer": "ICIQ，Avinguda dels Països Catalans 16, 43007 Tarragona，西班牙 · 最后更新于 <span class=\"upd\"></span> · © <span class=\"upd-y\"></span> Lulu Li"
  },
  "es": {
   "role": "Química computacional<br>ICIQ, Tarragona",
@@ -128,7 +128,7 @@ var I18N = {
   "mk_visited": "he visitado",
   "mk_hint": "arrastra para moverte; pellizca o usa + y &minus; para hacer zoom",
   "mk_note": "Viaja más, siente más.",
-  "footer": "ICIQ, Avinguda dels Països Catalans 16, 43007 Tarragona, España · Actualizado en <span class=\"upd\"></span>"
+  "footer": "ICIQ, Avinguda dels Països Catalans 16, 43007 Tarragona, España · Actualizado en <span class=\"upd\"></span> · © <span class=\"upd-y\"></span> Lulu Li"
  }
 };
 var I18N_MONTHS = {"zh": ["", "1 月", "2 月", "3 月", "4 月", "5 月", "6 月", "7 月", "8 月", "9 月", "10 月", "11 月", "12 月"], "es": ["", "ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]};
@@ -159,6 +159,7 @@ var I18N_MONTHS = {"zh": ["", "1 月", "2 月", "3 月", "4 月", "5 月", "6 �
       var ES_M = ['', 'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
       var txt = l === 'zh' ? y + ' 年 ' + mi + ' 月' : l === 'es' ? ES_M[mi] + ' de ' + y : EN_M[mi] + ' ' + y;
       [].forEach.call(document.querySelectorAll('.upd'), function (n) { n.textContent = txt; });
+      [].forEach.call(document.querySelectorAll('.upd-y'), function (n) { n.textContent = y; });
     }
     document.documentElement.lang = l === 'zh' ? 'zh-CN' : l;
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lang') === l ? 'true' : 'false'); });
