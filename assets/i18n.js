@@ -2,8 +2,9 @@
 var I18N = {
  "zh": {
   "role": "计算化学研究者<br>ICIQ，塔拉戈纳",
+  "touch": "联系我",
   "l_email": "邮箱",
-  "l_papers": "论文",
+  "l_papers": "发表论文",
   "l_id": "ID",
   "l_code": "代码",
   "l_social": "社交",
@@ -67,8 +68,9 @@ var I18N = {
  },
  "es": {
   "role": "Química computacional<br>ICIQ, Tarragona",
+  "touch": "Escríbeme",
   "l_email": "Correo",
-  "l_papers": "Artículos",
+  "l_papers": "Publicaciones",
   "l_id": "ID",
   "l_code": "Código",
   "l_social": "Redes",

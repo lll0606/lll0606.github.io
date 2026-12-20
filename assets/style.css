@@ -36,7 +36,16 @@ img { max-width: 100%; display: block; }
 .side ul { list-style: none; padding: 0; margin: 0; font-size: 15px; }
 .side li { padding: 5px 0; border-top: 1px solid var(--line); }
 .side li:last-child { border-bottom: 1px solid var(--line); }
-.side li span { display: inline-block; width: 74px; color: var(--soft); font-size: 13px; }
+.side li { display: flex; align-items: center; }
+.side li span { display: inline-block; width: 82px; color: var(--soft); font-size: 13px; }
+.side .si { width: 16px; height: 16px; flex: none; margin-right: 9px; }
+.si-mail { color: var(--ink); }
+.si-googlescholar { color: #4285F4; }
+.si-orcid { color: #A6CE39; }
+.si-github { color: #181717; }
+.si-linkedin { color: #0A66C2; }
+.side .touch { display: inline-block; margin-top: 18px; padding: 8px 18px; border-radius: 99px; background: var(--ink); color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; transition: background .2s; }
+.side .touch:hover { background: var(--sea); text-decoration: none; }
 .side nav { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; font-weight: 600; }
 .side nav a { color: var(--ink); }
 
