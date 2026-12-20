@@ -5,7 +5,7 @@ It writes assets/map.js (land mask + places + drawing code) and the map block in
 Land outline: Natural Earth 1:50m land (public domain), tools/data/ne_50m_land.geojson
 The map window reaches down to the equator so the whole South China Sea is included.
 """
-import base64, json, math, pathlib
+import base64, hashlib, json, math, pathlib, re
 from PIL import Image, ImageDraw
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -95,6 +95,14 @@ def land_mask():
     return w, h, base64.b64encode(bits).decode()
 
 
+def stamp_version(path, name):
+    """Give index.html a new ?v= for this file whenever its content changes, so browsers never show an old copy."""
+    index = path.parent.parent / "index.html"
+    v = hashlib.sha1(path.read_bytes()).hexdigest()[:8]
+    t = index.read_text(encoding="utf-8")
+    index.write_text(re.sub(r"assets/" + re.escape(name) + r"\?v=[0-9a-zA-Z]+", "assets/" + name + "?v=" + v, t), encoding="utf-8")
+
+
 def main():
     w, h, b64 = land_mask()
     places = []
@@ -132,3 +140,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    stamp_version(JS_OUT, "map.js")
