@@ -103,6 +103,8 @@ summary { cursor: pointer; font-weight: 700; }
 .map-key .k.lived { background: var(--sun); border: 1.5px solid var(--ink); }
 .map-key .k.visited { background: var(--sea); margin-left: 10px; }
 
+.map-note { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-size: 20px; color: var(--ink); margin: 6px 2px 0; }
+
 footer { margin-top: 70px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--soft); font-size: 13.5px; }
 
 @media (max-width: 860px) {
