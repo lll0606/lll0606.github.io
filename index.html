@@ -5,37 +5,39 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Lulu Li</title>
   <meta name="description" content="Lulu Li, computational chemist at ICIQ in Tarragona. Catalysts under working conditions, machine-learning potentials, polarons.">
-  <link rel="stylesheet" href="assets/style.css?v=9">
+  <link rel="stylesheet" href="assets/style.css?v=11">
   <link rel="icon" type="image/jpeg" href="assets/img/avatar.jpg">
 </head>
 <body>
+<div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" lang="en">EN</button><button type="button" data-lang="zh" lang="zh-CN">中文</button><button type="button" data-lang="es" lang="es">ES</button></div>
 <div class="page">
 
   <aside class="side">
     <img class="photo" src="assets/img/me.jpg" alt="Painting of Lulu standing by the sea in a harbour, with boats behind and yellow flowers in front">
     <h1>Lulu Li</h1>
-    <p class="role">Computational chemist<br>ICIQ, Tarragona</p>
+    <p class="role" data-i18n="role">Computational chemist<br>ICIQ, Tarragona</p>
     <ul>
-      <li><span>Email</span><a href="mailto:lli@iciq.es">lli@iciq.es</a></li>
-      <li><span>Papers</span><a href="https://scholar.google.com/citations?user=PohTCUYAAAAJ">Google Scholar</a></li>
-      <li><span>ID</span><a href="https://orcid.org/0000-0002-7790-090X">ORCID</a></li>
-      <li><span>Code</span><a href="https://github.com/lll0606">GitHub</a></li>
-      <li><span>Social</span><a href="https://www.linkedin.com/in/lulu-li-896a18219/">LinkedIn</a></li>
+      <li><span data-i18n="l_email">Email</span><a href="mailto:lli@iciq.es">lli@iciq.es</a></li>
+      <li><span data-i18n="l_papers">Papers</span><a href="https://scholar.google.com/citations?user=PohTCUYAAAAJ">Google Scholar</a></li>
+      <li><span data-i18n="l_id">ID</span><a href="https://orcid.org/0000-0002-7790-090X">ORCID</a></li>
+      <li><span data-i18n="l_code">Code</span><a href="https://github.com/lll0606">GitHub</a></li>
+      <li><span data-i18n="l_social">Social</span><a href="https://www.linkedin.com/in/lulu-li-896a18219/">LinkedIn</a></li>
     </ul>
-    <nav><a href="#path">Path</a><a href="#research">Research</a><a href="#news">News</a><a href="#papers">Papers</a><a href="#beyond">Beyond research</a><a href="#places">Places</a></nav>
+    <nav><a href="#path" data-i18n="n_path">Path</a><a href="#research" data-i18n="n_research">Research</a><a href="#news" data-i18n="n_news">News</a><a href="#papers" data-i18n="n_papers">Papers</a><a href="#beyond" data-i18n="n_beyond">Beyond research</a><a href="#places" data-i18n="n_places">Places</a></nav>
   </aside>
 
   <main>
-    <p class="hello"><img class="avatar" src="assets/img/avatar.jpg" alt="Painting of Lulu taking a photo with a camera, wearing a straw hat">Hi, I'm Lulu<span class="wave"></span></p>
-    <p>I'm a computational chemist and postdoc in <a href="https://iciq.org/research-group/prof-nuria-lopez/overview/">Prof. Núria López's group</a> at ICIQ in Tarragona, Spain, where I'm also the Scientific Group Coordinator.</p>
-    <p>I simulate catalysts under working conditions with DFT simulations, machine-learning potentials and molecular dynamics, and share the simulation data openly on <a class="nowrap" href="https://www.iochem-bd.org/">ioChem-BD</a>.</p>
+    <p class="hello"><img class="avatar" src="assets/img/avatar.jpg" alt="Painting of Lulu taking a photo with a camera, wearing a straw hat"><span data-i18n="hello">Hi, I'm Lulu</span><span class="wave"></span></p>
+    <p data-i18n="intro1">I'm a computational chemist and postdoc in <a href="https://iciq.org/research-group/prof-nuria-lopez/overview/">Prof. Núria López's group</a> at ICIQ in Tarragona, Spain, where I'm also the Scientific Group Coordinator.</p>
+    <p data-i18n="intro2">I simulate catalysts under working conditions with DFT simulations, machine-learning potentials and molecular dynamics, and share the simulation data openly on <a class="nowrap" href="https://www.iochem-bd.org/">ioChem-BD</a>.</p>
 
-    <p>Lately I'm working on the EIC project AIM.</p>
-    <p>Outside work, I like design, making beautiful plots and exercise, and I'd love to live a long and prosperous life. I'm also curious about how the brain learns, compared with the neural networks I train.</p>
-    <p class="motto"><span lang="zh-CN">流水不争先，争的是滔滔不绝。</span> <em>Flowing water does not race to be first. It strives to keep flowing, without end.</em></p>
+    <p data-i18n="intro3">My path in computational chemistry started in Dalian, grew during my PhD in Tianjin, where I combined simulations with my own experiments, and brought me to Tarragona in 2023.</p>
+    <p data-i18n="lately">Lately I'm working on the EIC project AIM.</p>
+    <p data-i18n="outside">Outside work, I like design, making beautiful plots and exercise, and I'd love to live a long and prosperous life. I'm also curious about how the brain learns, compared with the neural networks I train.</p>
+    <p class="motto" data-i18n="motto"><span lang="zh-CN">流水不争先，争的是滔滔不绝。</span> <em>Flowing water does not race to be first. It strives to keep flowing, without end.</em></p>
 
 
-    <h2 id="path">Path</h2>
+    <h2 id="path" data-i18n="h_path">Path</h2>
     <svg width="0" height="0" style="position:absolute" aria-hidden="true">
       <defs>
         <filter id="wob" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="1" seed="3"/><feDisplacementMap in="SourceGraphic" scale="1.1"/></filter>
@@ -47,56 +49,56 @@
       </defs>
     </svg>
     <ul class="path">
-      <li><svg class="ic" aria-hidden="true"><use href="#i-team"/></svg><span class="y">2026 to now</span><span class="sep" aria-hidden="true">|</span><span class="tx">Postdoc on the EIC project AIM and Scientific Group Coordinator, <a href="https://iciq.org/research-group/prof-nuria-lopez/overview/">López group</a>, ICIQ</span></li>
-      <li><svg class="ic" aria-hidden="true"><use href="#i-eu"/></svg><span class="y">2024 to 2026</span><span class="sep" aria-hidden="true">|</span><span class="tx">Marie Skłodowska-Curie postdoctoral fellow (ADAMox), <a href="https://iciq.org/research-group/prof-nuria-lopez/overview/">López group</a>, ICIQ</span></li>
-      <li><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg><span class="y">2023 to 2024</span><span class="sep" aria-hidden="true">|</span><span class="tx">Postdoctoral researcher, <a href="https://iciq.org/research-group/prof-nuria-lopez/overview/">López group</a>, ICIQ, Spain</span></li>
-      <li><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg><span class="y">2017 to 2023</span><span class="sep" aria-hidden="true">|</span><span class="tx">MSc and PhD in Chemical Engineering, <a href="https://gonglab.tju.edu.cn/">ECAT</a>, Tianjin University, China</span></li>
-      <li><svg class="ic" aria-hidden="true"><use href="#i-flask"/></svg><span class="y">2013 to 2017</span><span class="sep" aria-hidden="true">|</span><span class="tx">BSc in Applied Chemistry, Dalian University of Technology, China</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-team"/></svg><span class="y" data-i18n="py1">2026 to now</span><span class="sep" aria-hidden="true">|</span><span class="tx" data-i18n="pt1">Postdoc on the EIC project AIM and Scientific Group Coordinator, <a href="https://iciq.org/research-group/prof-nuria-lopez/overview/">López group</a>, ICIQ</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-eu"/></svg><span class="y" data-i18n="py2">2024 to 2026</span><span class="sep" aria-hidden="true">|</span><span class="tx" data-i18n="pt2">Marie Skłodowska-Curie postdoctoral fellow (ADAMox), <a href="https://iciq.org/research-group/prof-nuria-lopez/overview/">López group</a>, ICIQ</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-plane"/></svg><span class="y" data-i18n="py3">2023 to 2024</span><span class="sep" aria-hidden="true">|</span><span class="tx" data-i18n="pt3">Postdoctoral researcher on the EIC Pathfinder project <a href="https://cordis.europa.eu/project/id/101115456">SUPERVAL</a>, <a href="https://iciq.org/research-group/prof-nuria-lopez/overview/">López group</a>, ICIQ, Spain</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg><span class="y" data-i18n="py4">2017 to 2023</span><span class="sep" aria-hidden="true">|</span><span class="tx" data-i18n="pt4">MSc and PhD in Chemical Engineering, <a href="https://gonglab.tju.edu.cn/">ECAT</a>, Tianjin University, China</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-flask"/></svg><span class="y" data-i18n="py5">2013 to 2017</span><span class="sep" aria-hidden="true">|</span><span class="tx" data-i18n="pt5">BSc in Applied Chemistry, Dalian University of Technology, China</span></li>
     </ul>
 
-    <h2 id="research">Research</h2>
+    <h2 id="research" data-i18n="h_research">Research</h2>
     <div class="res">
       <article class="card">
         <div class="pic"><img src="assets/img/sketch-restructuring.svg" alt="" loading="lazy"></div>
-        <div class="body"><h3>Oxide restructuring and amorphisation</h3><p>How oxide catalysts get reduced, restructure and turn amorphous under reaction conditions.</p><div class="tags"><span>DFT</span><span>neural-network potentials</span><span>global optimisation</span></div><div class="refs"><a href="https://pubs.acs.org/doi/10.1021/acsenergylett.9b02749">ACS Energy Lett. 2020</a> · <a href="https://spj.science.org/doi/10.34133/research.0067">Research 2023</a></div></div>
+        <div class="body"><h3 data-i18n="r1t">Oxide restructuring and amorphisation</h3><p data-i18n="r1d">How oxide catalysts get reduced, restructure and turn amorphous under reaction conditions.</p><div class="tags"><span>DFT</span><span>neural-network potentials</span><span>global optimisation</span></div><div class="refs"><a href="https://pubs.acs.org/doi/10.1021/acsenergylett.9b02749">ACS Energy Lett. 2020</a> · <a href="https://spj.science.org/doi/10.34133/research.0067">Research 2023</a></div></div>
       </article>
       <article class="card">
         <div class="pic"><img src="assets/img/sketch-mlp.svg" alt="" loading="lazy"></div>
-        <div class="body"><h3>Machine-learning potentials you can trust</h3><p>Using latent-space maps to choose training data, so the potentials stay reliable.</p><div class="tags"><span>MLIPs</span><span>active learning</span><span>latent space</span></div><div class="refs"><a href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15003942/v2">ChemRxiv 2026</a></div></div>
+        <div class="body"><h3 data-i18n="r2t">Machine-learning potentials you can trust</h3><p data-i18n="r2d">Using latent-space maps to choose training data, so the potentials stay reliable.</p><div class="tags"><span>MLIPs</span><span>active learning</span><span>latent space</span></div><div class="refs"><a href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15003942/v2">ChemRxiv 2026</a></div></div>
       </article>
       <article class="card">
         <div class="pic"><img src="assets/img/sketch-polaron.svg" alt="" loading="lazy"></div>
-        <div class="body"><h3>Polarons and spins</h3><p>How polarons move on reducible oxides and reshape metal clusters on top, and how spin and lattice couple in electrocatalysts.</p><div class="tags"><span>polarons</span><span>Pt/CeO<sub>2</sub></span><span>spin</span></div><div class="refs"><a href="https://doi.org/10.1021/jacs.5c13140">JACS 2026, cover</a> · <a href="https://arxiv.org/abs/2605.07437">arXiv 2026</a></div></div>
+        <div class="body"><h3 data-i18n="r3t">Polarons and spins</h3><p data-i18n="r3d">How polarons move on reducible oxides and reshape metal clusters on top, and how spin and lattice couple in electrocatalysts.</p><div class="tags"><span>polarons</span><span>Pt/CeO<sub>2</sub></span><span>spin</span></div><div class="refs"><a href="https://doi.org/10.1021/jacs.5c13140" data-i18n="jacscover">JACS 2026, cover</a> · <a href="https://arxiv.org/abs/2605.07437">arXiv 2026</a></div></div>
       </article>
       <article class="card">
         <div class="pic"><img src="assets/img/sketch-interface.svg" alt="" loading="lazy"></div>
-        <div class="body"><h3>Water and ions at electrodes</h3><p>What interfacial water and alkali cations do during CO<sub>2</sub> reduction and oxygen evolution.</p><div class="tags"><span>electrochemistry</span><span>explicit solvation</span><span>CO<sub>2</sub>RR, OER</span></div></div>
+        <div class="body"><h3 data-i18n="r4t">Water and ions at electrodes</h3><p data-i18n="r4d">What interfacial water and alkali cations do during CO<sub>2</sub> reduction and oxygen evolution.</p><div class="tags"><span>electrochemistry</span><span>explicit solvation</span><span>CO<sub>2</sub>RR, OER</span></div></div>
       </article>
     </div>
 
 
-    <h2 id="news">News</h2>
+    <h2 id="news" data-i18n="h_news">News</h2>
     <ul class="news">
-      <li><span class="d">Dec 2026</span><span>Received the <a href="https://www.fhi.mpg.de/2344301/2026_ertl_lecture">Clara Immerwahr Award 2026</a> in Berlin and gave the award lecture.</span></li>
-      <li><span class="d">Oct 2026</span><span>Started on the EIC Pathfinder project <a href="https://cordis.europa.eu/project/id/101306664">AIM</a>, with the <a href="https://iciq.org/new/eu-funds-aim-project-to-develop-ai-driven-digital-twins-for-waste-to-value-technologies/">kick-off meeting</a> in Barcelona on 3 November.</span></li>
-      <li><span class="d">Aug 2026</span><span>Became Scientific Group Coordinator in the <a href="https://iciq.org/research-group/prof-nuria-lopez/overview/">López group</a>.</span></li>
-      <li><span class="d">Jul 2026</span><span><a href="https://mediatheque.lindau-nobel.org/meetings/2026">75th Lindau Nobel Laureate Meeting</a>, and a talk at <a href="https://ictac20.nl/">ICTAC 2026</a> in Delft.</span></li>
-      <li><span class="d">Apr 2026</span><span>Our polaron paper made the <a href="https://doi.org/10.1021/jacs.5c13140">cover of JACS</a>.</span></li>
-      <li><span class="d">Aug 2024</span><span>Started my Marie Skłodowska-Curie fellowship, <a href="https://cordis.europa.eu/project/id/101149049">ADAMox</a>.</span></li>
+      <li><span class="d" data-m="12" data-y="2026">Dec 2026</span><span data-i18n="m1">Received the <a href="https://www.fhi.mpg.de/2344301/2026_ertl_lecture">Clara Immerwahr Award 2026</a> in Berlin and gave the award lecture.</span></li>
+      <li><span class="d" data-m="10" data-y="2026">Oct 2026</span><span data-i18n="m2">Started on the EIC Pathfinder project <a href="https://cordis.europa.eu/project/id/101306664">AIM</a>, with the <a href="https://iciq.org/new/eu-funds-aim-project-to-develop-ai-driven-digital-twins-for-waste-to-value-technologies/">kick-off meeting</a> in Barcelona on 3 November.</span></li>
+      <li><span class="d" data-m="8" data-y="2026">Aug 2026</span><span data-i18n="m3">Became Scientific Group Coordinator in the <a href="https://iciq.org/research-group/prof-nuria-lopez/overview/">López group</a>.</span></li>
+      <li><span class="d" data-m="7" data-y="2026">Jul 2026</span><span data-i18n="m4"><a href="https://mediatheque.lindau-nobel.org/meetings/2026">75th Lindau Nobel Laureate Meeting</a>, and a talk at <a href="https://ictac20.nl/">ICTAC 2026</a> in Delft.</span></li>
+      <li><span class="d" data-m="4" data-y="2026">Apr 2026</span><span data-i18n="m5">Our polaron paper made the <a href="https://doi.org/10.1021/jacs.5c13140">cover of JACS</a>.</span></li>
+      <li><span class="d" data-m="8" data-y="2024">Aug 2024</span><span data-i18n="m8">Started my Marie Skłodowska-Curie fellowship, <a href="https://cordis.europa.eu/project/id/101149049">ADAMox</a>.</span></li>
     </ul>
 
-    <h2 id="papers">Papers</h2>
+    <h2 id="papers" data-i18n="h_papers">Papers</h2>
     <div class="sel">
-      <div class="paper"><a class="thumb" href="https://doi.org/10.1021/jacs.5c13140"><img src="assets/img/jacs-cover-2026.jpg" alt="JACS cover, 1 April 2026" loading="lazy"></a><div><a href="https://doi.org/10.1021/jacs.5c13140">Dynamic polaronic control of metal cluster adaptability on reducible oxides</a><small>J. Am. Chem. Soc. 2026 · first and co-corresponding author · cover</small></div></div>
-      <div class="paper"><span class="thumb"></span><div><a href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15003942/v2">Balancing diversity and efficiency in training datasets for robust machine learning interatomic potentials</a><small>ChemRxiv 2026 · co-first author</small></div></div>
-      <div class="paper"><a class="thumb" href="https://spj.science.org/doi/10.34133/research.0067"><img src="assets/img/research-cover-2023.jpg" alt="Research cover, 2023" loading="lazy"></a><div><a href="https://spj.science.org/doi/10.34133/research.0067">Neural network accelerated investigation of the dynamic structure-performance relations of electrochemical CO<sub>2</sub> reduction over SnO<sub>x</sub> surfaces</a><small>Research 2023 · co-first author · cover</small></div></div>
-      <div class="paper"><span class="thumb"></span><div><a href="https://pubs.rsc.org/en/content/articlelanding/2020/cs/d0cs00795a">Theoretical insights into single-atom catalysts</a><small>Chem. Soc. Rev. 2020 · first author</small></div></div>
-      <div class="paper"><span class="thumb"></span><div><a href="https://pubs.acs.org/doi/10.1021/acsenergylett.9b02749">Tuning oxygen vacancies of oxides for promoting electrocatalytic reduction of carbon dioxide</a><small>ACS Energy Lett. 2020 · co-first author</small></div></div>
+      <div class="paper"><a class="thumb" href="https://doi.org/10.1021/jacs.5c13140"><img src="assets/img/jacs-cover-2026.jpg" alt="JACS cover, 1 April 2026" loading="lazy"></a><div><a href="https://doi.org/10.1021/jacs.5c13140">Dynamic polaronic control of metal cluster adaptability on reducible oxides</a><small>J. Am. Chem. Soc. 2026 · <span data-i18n="ro1">first and co-corresponding author · cover</span></small></div></div>
+      <div class="paper"><span class="thumb"></span><div><a href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15003942/v2">Balancing diversity and efficiency in training datasets for robust machine learning interatomic potentials</a><small>ChemRxiv 2026 · <span data-i18n="ro2">co-first author</span></small></div></div>
+      <div class="paper"><a class="thumb" href="https://spj.science.org/doi/10.34133/research.0067"><img src="assets/img/research-cover-2023.jpg" alt="Research cover, 2023" loading="lazy"></a><div><a href="https://spj.science.org/doi/10.34133/research.0067">Neural network accelerated investigation of the dynamic structure-performance relations of electrochemical CO<sub>2</sub> reduction over SnO<sub>x</sub> surfaces</a><small>Research 2023 · <span data-i18n="ro3">co-first author · cover</span></small></div></div>
+      <div class="paper"><span class="thumb"></span><div><a href="https://pubs.rsc.org/en/content/articlelanding/2020/cs/d0cs00795a">Theoretical insights into single-atom catalysts</a><small>Chem. Soc. Rev. 2020 · <span data-i18n="ro4">first author</span></small></div></div>
+      <div class="paper"><span class="thumb"></span><div><a href="https://pubs.acs.org/doi/10.1021/acsenergylett.9b02749">Tuning oxygen vacancies of oxides for promoting electrocatalytic reduction of carbon dioxide</a><small>ACS Energy Lett. 2020 · <span data-i18n="ro5">co-first author</span></small></div></div>
     </div>
     <details>
-      <summary>All 42 papers and 2 preprints</summary>
-      <p class="legend"><sup>†</sup> co-first author · <sup>*</sup> corresponding author</p>
-        <h3 class="year">Preprints</h3>
+      <summary data-i18n="allpapers">All 42 papers and 2 preprints</summary>
+      <p class="legend" data-i18n="legend"><sup>†</sup> co-first author · <sup>*</sup> corresponding author</p>
+        <h3 class="year" data-i18n="preprints">Preprints</h3>
         <ul class="pubs">
           <li>P. Sanz Berman<sup>†</sup>, <b>L. Li</b><sup>†</sup>, Z. Lian, N. López<sup>*</sup>. <a href="https://chemrxiv.org/doi/full/10.26434/chemrxiv.15003942/v2">Balancing Diversity and Efficiency in Training Datasets for Robust Machine Learning Interatomic Potentials.</a> <i>ChemRxiv</i> <b>2026</b>.</li>
           <li>A. Gaje<sup>†</sup>, <b>L. Li</b><sup>†</sup>, <i>et al.</i> <a href="https://arxiv.org/abs/2605.07437">Spin-lattice Coupling Enables Adaptive Adsorption in Magnetically-driven Electrocatalysts.</a> <i>arXiv</i> <b>2026</b>.</li>
@@ -176,24 +178,25 @@
     </details>
 
 
-    <h2 id="beyond">Beyond research</h2>
-    <p>I supervise PhD and visiting students, talk about catalysis with the public at European Researchers' Night, and share MSCA application tips with younger researchers.</p>
+    <h2 id="beyond" data-i18n="h_beyond">Beyond research</h2>
+    <p data-i18n="beyond">I supervise PhD and visiting students, talk about catalysis with the public at European Researchers' Night, and share MSCA application tips with younger researchers.</p>
 
-    <h2 id="places">Places</h2>
+    <h2 id="places" data-i18n="h_places">Places</h2>
     <!-- places:start (generated by tools/make_map.py) -->
     <div class="map" id="placesMap">
       <canvas></canvas><div class="map-pins"></div><div class="map-tip"></div>
       <div class="map-ctrl"><button type="button" data-z="in" aria-label="Zoom in">+</button><button type="button" data-z="out" aria-label="Zoom out">&minus;</button><button type="button" data-z="reset" aria-label="Reset map">&#8634;</button></div>
     </div>
-    <p class="map-key"><span class="k lived"></span>lived <span class="k visited"></span>visited<span class="map-hint">drag to move, pinch or use + and &minus; to zoom</span></p>
-    <p class="map-note">Travel more, feel more.</p>
+    <p class="map-key"><span class="k lived"></span><span data-i18n="mk_lived">lived</span> <span class="k visited"></span><span data-i18n="mk_visited">visited</span><span class="map-hint" data-i18n="mk_hint">drag to move, pinch or use + and &minus; to zoom</span></p>
+    <p class="map-note" data-i18n="mk_note">Travel more, feel more.</p>
     <!-- places:end -->
 
-    <footer>ICIQ, Avinguda dels Països Catalans 16, 43007 Tarragona, Spain · Last updated December 2026</footer>
+    <footer data-i18n="footer">ICIQ, Avinguda dels Països Catalans 16, 43007 Tarragona, Spain · Last updated December 2026</footer>
   </main>
 
 </div>
 <script data-goatcounter="https://lll0606.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script src="assets/map.js?v=1" defer></script>
+<script src="assets/i18n.js?v=2" defer></script>
+<script src="assets/map.js?v=2" defer></script>
 </body>
 </html>

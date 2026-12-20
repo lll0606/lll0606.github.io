@@ -20,6 +20,14 @@ img { max-width: 100%; display: block; }
 
 .page { max-width: 1160px; margin: 0 auto; padding: 0 32px; display: grid; grid-template-columns: 320px 1fr; gap: 60px; }
 
+/* language switch */
+.lang { position: fixed; top: 14px; right: 16px; z-index: 20; display: flex; background: rgba(255,255,255,.92); border: 1px solid var(--line); border-radius: 99px; padding: 3px; box-shadow: 0 1px 4px rgba(0,0,0,.06); backdrop-filter: blur(4px); }
+.lang button { border: 0; background: transparent; color: var(--soft); font: 600 13px/1 "Figtree", "PingFang SC", "Microsoft YaHei", sans-serif; padding: 6px 11px; border-radius: 99px; cursor: pointer; }
+.lang button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.lang button:hover:not([aria-pressed="true"]) { color: var(--ink); }
+:lang(zh) .hello, :lang(zh) .hello * { font-style: normal; }
+:lang(zh) h2, :lang(zh) .side h1 { letter-spacing: .02em; }
+
 /* sidebar */
 .side { position: sticky; top: 0; align-self: start; padding: 56px 0 40px; }
 .side .photo { width: 100%; height: auto; border-radius: 14px; }
@@ -66,6 +74,7 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 .card p { margin: 0 0 12px; font-size: 14.5px; color: var(--soft); line-height: 1.6; }
 .tags span { display: inline-block; font-size: 12px; font-weight: 600; color: var(--sea); background: var(--sea-tint); border-radius: 99px; padding: 2px 10px; margin: 0 4px 4px 0; }
 .card .refs { font-size: 13px; margin-top: 4px; }
+
 
 
 .news { list-style: none; padding: 0; margin: 0; }

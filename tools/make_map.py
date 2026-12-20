@@ -52,6 +52,21 @@ PLACES = [
 ]
 
 LIVED_NOTE = {"Dalian": "lived 2013 to 2017", "Tianjin": "lived 2017 to 2023", "Tarragona": "living here since 2023"}
+LIVED_NOTE_ZH = {"Dalian": "2013 至 2017 年在这里生活", "Tianjin": "2017 至 2023 年在这里生活", "Tarragona": "2023 年起在这里生活"}
+LIVED_NOTE_ES = {"Dalian": "viví aquí de 2013 a 2017", "Tianjin": "viví aquí de 2017 a 2023", "Tarragona": "vivo aquí desde 2023"}
+COUNTRY = {"China": ("中国", "China"), "Spain": ("西班牙", "España"), "France": ("法国", "Francia"), "Germany": ("德国", "Alemania"),
+           "Italy": ("意大利", "Italia"), "the Netherlands": ("荷兰", "Países Bajos"), "Andorra": ("安道尔", "Andorra"), "Switzerland": ("瑞士", "Suiza")}
+CITY = {  # English name: (Chinese, Spanish)
+    "Dalian": ("大连", "Dalian"), "Tianjin": ("天津", "Tianjin"), "Tarragona": ("塔拉戈纳", "Tarragona"), "Beijing": ("北京", "Pekín"),
+    "Shanghai": ("上海", "Shanghái"), "Xi'an": ("西安", "Xi'an"), "Barcelona": ("巴塞罗那", "Barcelona"), "Zaragoza": ("萨拉戈萨", "Zaragoza"),
+    "Lyon": ("里昂", "Lyon"), "Paris": ("巴黎", "París"), "Lindau": ("林道", "Lindau"), "Berlin": ("柏林", "Berlín"), "Delft": ("代尔夫特", "Delft"),
+    "Seville": ("塞维利亚", "Sevilla"), "Granada": ("格拉纳达", "Granada"), "Sicily": ("西西里", "Sicilia"), "Naples": ("那不勒斯", "Nápoles"),
+    "Aachen": ("亚琛", "Aquisgrán"), "Cologne": ("科隆", "Colonia"), "Rennes": ("雷恩", "Rennes"), "Nantes": ("南特", "Nantes"),
+    "Andorra": ("安道尔", "Andorra"), "Xinjiang": ("新疆", "Xinjiang"), "Kunming": ("昆明", "Kunming"), "Sanya": ("三亚", "Sanya"),
+    "Shenyang": ("沈阳", "Shenyang"), "Xiamen": ("厦门", "Xiamen"), "Guizhou": ("贵州", "Guizhou"), "San Sebastián": ("圣塞巴斯蒂安", "San Sebastián"),
+    "Bilbao": ("毕尔巴鄂", "Bilbao"), "Madrid": ("马德里", "Madrid"), "Valencia": ("瓦伦西亚", "Valencia"),
+    "Zurich, Interlaken and Grindelwald": ("苏黎世、因特拉肯和格林德瓦", "Zúrich, Interlaken y Grindelwald"),
+}
 
 LON0, LON1, LAT0, LAT1 = -14, 146, 0, 62   # map window in degrees
 CELL = 0.2                                  # land mask resolution in degrees
@@ -81,10 +96,15 @@ def main():
     w, h, b64 = land_mask()
     places = []
     for name, country, lat, lon, kind in PLACES:
-        label = f"{name}, {country}" if name != country else name
+        cz, ce = CITY.get(name, (name, name)); kz, ke = COUNTRY.get(country, (country, country))
+        en = f"{name}, {country}" if name != country else name
+        zh = cz if name == country or kz == "中国" else kz + cz
+        es = f"{ce}, {ke}" if name != country else ce
         if kind == "lived":
-            label += " \u00b7 " + LIVED_NOTE.get(name, "lived")
-        places.append({"n": label, "lat": lat, "lon": lon, "k": kind})
+            en += " \u00b7 " + LIVED_NOTE.get(name, "lived")
+            zh += " \u00b7 " + LIVED_NOTE_ZH.get(name, "在这里生活过")
+            es += " \u00b7 " + LIVED_NOTE_ES.get(name, "viví aquí")
+        places.append({"n": {"en": en, "zh": zh, "es": es}, "lat": lat, "lon": lon, "k": kind})
     journey = [{"lat": p[2], "lon": p[3]} for p in PLACES if p[4] == "lived"]
     cfg = {"lon0": LON0, "lon1": LON1, "lat0": LAT0, "lat1": LAT1, "cell": CELL, "w": w, "h": h, "mask": b64,
            "places": places, "journey": journey}
@@ -96,9 +116,9 @@ def main():
              '<button type="button" data-z="out" aria-label="Zoom out">&minus;</button>'
              '<button type="button" data-z="reset" aria-label="Reset map">&#8634;</button></div>\n'
              '    </div>\n'
-             '    <p class="map-key"><span class="k lived"></span>lived <span class="k visited"></span>visited'
-             '<span class="map-hint">drag to move, pinch or use + and &minus; to zoom</span></p>\n'
-             '    <p class="map-note">Travel more, feel more.</p>\n'
+             '    <p class="map-key"><span class="k lived"></span><span data-i18n="mk_lived">lived</span> <span class="k visited"></span><span data-i18n="mk_visited">visited</span>'
+             '<span class="map-hint" data-i18n="mk_hint">drag to move, pinch or use + and &minus; to zoom</span></p>\n'
+             '    <p class="map-note" data-i18n="mk_note">Travel more, feel more.</p>\n'
              '    <!-- places:end -->')
     t = INDEX.read_text(encoding="utf-8")
     a, b = t.index("<!-- places:start"), t.index("<!-- places:end -->") + len("<!-- places:end -->")

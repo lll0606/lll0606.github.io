@@ -22,7 +22,8 @@
   function ux(lon) { return (lon - C.lon0) * COSM; }
   function uy(lat) { return C.lat1 - lat; }
 
-  var places = C.places.map(function (p) { return { n: p.n, k: p.k, x: ux(p.lon), y: uy(p.lat), lat: p.lat, lon: p.lon }; });
+  function lang() { var l = (document.documentElement.lang || 'en').slice(0, 2); return l === 'zh' || l === 'es' ? l : 'en'; }
+  var places = C.places.map(function (p) { return { names: p.n, k: p.k, x: ux(p.lon), y: uy(p.lat), lat: p.lat, lon: p.lon }; });
   var journey = C.journey.map(function (p) { return { x: ux(p.lon), y: uy(p.lat) }; });
 
   // view: screen = unit * s + t
@@ -123,7 +124,7 @@
   var pinEls = places.slice().sort(function (a, b) { return (a.k === 'lived' ? 0 : 1) - (b.k === 'lived' ? 0 : 1); })
     .map(function (p) {
       var b = document.createElement('button');
-      b.type = 'button'; b.className = 'pin ' + p.k; b.setAttribute('aria-label', p.n); b._p = p;
+      b.type = 'button'; b.className = 'pin ' + p.k; b.setAttribute('aria-label', p.names[lang()] || p.names.en); b._p = p;
       b.addEventListener('mouseenter', function () { showTip(b); });
       b.addEventListener('mouseleave', hideTip);
       b.addEventListener('focus', function () { showTip(b); });
@@ -135,7 +136,7 @@
 
   function showTip(b) {
     var p = b._p;
-    tip.textContent = p.n;
+    tip.textContent = p.names[lang()] || p.names.en;
     tip.style.left = (p.x * s + tx) + 'px';
     tip.style.top = (p.y * s + ty) + 'px';
     tip.classList.add('on');
@@ -200,6 +201,11 @@
   }
   window.addEventListener('pointerup', up);
   window.addEventListener('pointercancel', up);
+
+  document.addEventListener('langchange', function () {
+    hideTip();
+    pinEls.forEach(function (b) { b.setAttribute('aria-label', b._p.names[lang()] || b._p.names.en); });
+  });
 
   window.addEventListener('resize', resize);
   resize();
