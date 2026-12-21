@@ -32,6 +32,8 @@ img { max-width: 100%; display: block; }
 .side { position: sticky; top: 0; align-self: start; padding: 56px 0 40px; }
 .side .photo { width: 100%; height: auto; border-radius: 14px; }
 .side h1 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; font-size: 40px; line-height: 1.05; margin: 22px 0 6px; }
+.side .cnname { margin: -2px 0 6px; font-size: 14px; color: var(--ink); letter-spacing: .03em; }
+.side .cnname:empty { display: none; }
 .side .role { color: var(--soft); margin: 0 0 18px; font-size: 15px; line-height: 1.5; }
 .side ul { list-style: none; padding: 0; margin: 0; font-size: 15px; }
 .side li { padding: 5px 0; border-top: 1px solid var(--line); }

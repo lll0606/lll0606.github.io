@@ -27,6 +27,7 @@ IOCHEM = "https://www.iochem-bd.org/"
 MOTTO_ZH = '<span lang="zh-CN">流水不争先，争的是滔滔不绝。</span>'
 
 ZH = {
+    "cnname": "李璐璐（曾用名 李陆陆）",
     "role": "计算化学研究者<br>ICIQ，塔拉戈纳",
     "touch": "联系我",
     "reveal": "长按 3 秒显示",
@@ -66,6 +67,7 @@ ZH = {
 }
 
 ES = {
+    "cnname": "",
     "role": "Química computacional<br>ICIQ, Tarragona",
     "touch": "Escríbeme",
     "reveal": "Mantén pulsado 3 s",
