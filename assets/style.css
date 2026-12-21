@@ -46,6 +46,11 @@ img { max-width: 100%; display: block; }
 .si-linkedin { color: #0A66C2; }
 .side .touch { display: inline-block; margin-top: 18px; padding: 8px 18px; border-radius: 99px; background: var(--ink); color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; transition: background .2s; }
 .side .touch:hover { background: var(--sea); text-decoration: none; }
+.reveal { position: relative; overflow: hidden; border: 1px dashed var(--line); background: var(--tint); color: var(--soft); font: 500 12.5px/1 "Figtree", "PingFang SC", sans-serif; padding: 6px 10px; border-radius: 99px; cursor: pointer; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; touch-action: none; }
+.reveal::before { content: ""; position: absolute; inset: 0; width: calc(var(--p, 0) * 100%); background: var(--sea-tint); z-index: -1; }
+.reveal { z-index: 0; }
+.reveal.holding { color: var(--sea); border-color: var(--sea); }
+.side .revealed { color: var(--sea); }
 .side nav { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; font-weight: 600; }
 .side nav a { color: var(--ink); }
 

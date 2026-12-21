@@ -29,6 +29,7 @@ MOTTO_ZH = '<span lang="zh-CN">流水不争先，争的是滔滔不绝。</span>
 ZH = {
     "role": "计算化学研究者<br>ICIQ，塔拉戈纳",
     "touch": "联系我",
+    "reveal": "长按 3 秒显示",
     "l_email": "邮箱", "l_papers": "发表论文", "l_id": "ID", "l_code": "代码", "l_social": "社交",
     "n_path": "经历", "n_research": "研究", "n_news": "动态", "n_papers": "论文", "n_beyond": "科研之外", "n_places": "我的地图",
     "hello": "你好，我是璐璐",
@@ -67,6 +68,7 @@ ZH = {
 ES = {
     "role": "Química computacional<br>ICIQ, Tarragona",
     "touch": "Escríbeme",
+    "reveal": "Mantén pulsado 3 s",
     "l_email": "Correo", "l_papers": "Publicaciones", "l_id": "ID", "l_code": "Código", "l_social": "Redes",
     "n_path": "Trayectoria", "n_research": "Investigación", "n_news": "Noticias", "n_papers": "Publicaciones", "n_beyond": "Más allá de la investigación", "n_places": "Mi mapa",
     "hello": "Hola, soy Lulu",
