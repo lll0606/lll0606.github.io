@@ -8,7 +8,13 @@
   var tip = root.querySelector('.map-tip');
   var ctx = canvas.getContext('2d');
 
-  var INK = '#1d2733', SEA = '#1f6f9f', SUN = '#f2c230', DOT = '#b8c2ce', SEA_L = '#7fb3d6', SUN_L = '#f3cf5e';
+  var INK, SEA, SUN, DOT, SEA_L, SUN_L;
+  function readColors() {   // colours come from the stylesheet, so the map follows light / dark mode
+    var cs = getComputedStyle(document.documentElement), v = function (n, d) { return (cs.getPropertyValue(n) || '').trim() || d; };
+    INK = v('--ink', '#1d2733'); SEA = v('--sea', '#1f6f9f'); SUN = v('--sun', '#f2c230');
+    DOT = v('--map-dot', '#b8c2ce'); SEA_L = v('--map-sea-l', '#7fb3d6'); SUN_L = v('--map-sun-l', '#f3cf5e');
+  }
+  readColors();
   var COSM = Math.cos(((C.lat0 + C.lat1) / 2) * Math.PI / 180);
   var UW = (C.lon1 - C.lon0) * COSM, UH = C.lat1 - C.lat0;   // map size in "units"
 
@@ -64,6 +70,7 @@
   }
 
   function render() {
+    readColors();
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, W, H);
     // dot spacing about 9 px on screen, whatever the zoom
@@ -202,6 +209,7 @@
   window.addEventListener('pointerup', up);
   window.addEventListener('pointercancel', up);
 
+  document.addEventListener('themechange', function () { draw(); });
   document.addEventListener('langchange', function () {
     hideTip();
     pinEls.forEach(function (b) { b.setAttribute('aria-label', b._p.names[lang()] || b._p.names.en); });
